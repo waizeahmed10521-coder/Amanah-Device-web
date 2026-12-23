@@ -1,0 +1,6 @@
+{
+  "name": "Amanah Device",
+  "description": "The device of the Responsible — Energy-saving and water-saving electrical home devices including motion-sensor LED bulbs, automatic water pump controllers, touchless sensor faucets, and portable solar panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

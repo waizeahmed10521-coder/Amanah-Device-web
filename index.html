@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amanah Device — The device of the Responsible</title>
+    <meta
+      name="description"
+      content="Trustworthy, energy-saving and water-saving electrical devices for everyday homes. Shop motion-sensor LED bulbs, automatic pump controllers, infrared sensor faucets, and portable solar panels."
+    />
+    <meta property="og:title" content="Amanah Device — The device of the Responsible" />
+    <meta
+      property="og:description"
+      content="Trustworthy, energy-saving and water-saving electrical devices for everyday homes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var saved = localStorage.getItem('amanah-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#F8FAF9] text-[#0E1B16] antialiased selection:bg-[#006B47]/20 selection:text-[#004A31] dark:bg-[#0B120F] dark:text-[#EDF3F0] dark:selection:bg-[#1EA87A]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
